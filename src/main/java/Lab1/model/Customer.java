@@ -6,6 +6,8 @@ public class Customer extends Person {
         super(id, name, address, phone, age,email);
         this.pin=pin;
     }
+    public String getPin() { return pin; }
+
     @Override
     public void personalInformation(){
         System.out.println("Person's information :");
